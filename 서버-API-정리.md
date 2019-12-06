@@ -127,6 +127,7 @@ office_id: "value"
 
 * Response Body 예시
 <div class="highlight"><pre class="codehilite"><code>
+  성공의 경우
 {
     "result": 0,
     "errorCode": 0,
@@ -134,6 +135,7 @@ office_id: "value"
     "model": null
 }
 
+  실패의 경우
 {
     "result": -1,
     "errorCode": 0,
