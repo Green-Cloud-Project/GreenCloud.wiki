@@ -34,7 +34,6 @@ Content-Type: application/json
 
 * Response Body 설명 
 
-<h4>Response Body 설명</h4>
 <table class="table">
         <thead><tr>
 <th>Column</th>
