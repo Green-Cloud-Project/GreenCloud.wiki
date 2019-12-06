@@ -2,6 +2,9 @@
 * http://greencloud.iptime.org:1218/
 > BASE URL 뒤에 원하는 리소스를 붙혀 사용합니다.
 
+# 참고링크: Postman 
+* https://documenter.getpostman.com/view/1188599/SVfMSqJu?version=latest#2dee1797-6e9a-42c2-a283-febe8677487d
+
 # 대여소 API
 <div class="highlight"><pre class="codehilite"><code>GET /findRentalOffice -&gt; 대여소 목록을 반환합니다.</div>
 
@@ -135,7 +138,7 @@ office_id: "value"
     "model": null
 }
 
-  실패의 경우
+   실패의 경우
 {
     "result": -1,
     "errorCode": 0,
