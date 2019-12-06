@@ -2,7 +2,7 @@
 * http://greencloud.iptime.org:1218/
 > BASE URL 뒤에 원하는 리소스를 붙혀 사용합니다.
 
-# 참고링크: Postman 
+# Postman에서 실행 가능한 api 링크 
 * https://documenter.getpostman.com/view/1188599/SVfMSqJu?version=latest#2dee1797-6e9a-42c2-a283-febe8677487d
 
 # 대여소 API
