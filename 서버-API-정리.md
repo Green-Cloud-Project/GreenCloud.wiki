@@ -79,7 +79,7 @@ Content-Type: application/json
 <div class="highlight"><pre class="codehilite"><code>GET /listFavority -&gt; 즐겨찾기 목록을 반환합니다.</div>
 
 * Request Header 구조
-<div class="highlight"><pre class="codehilite"><code>GET /products
+<div class="highlight"><pre class="codehilite"><code>GET /listFavority
 Content-Type: application/json
 token: "User token"
 </code></pre></div>
@@ -112,17 +112,17 @@ token: "User token"
 </code></pre></div>
 
 # 즐겨찾기 추가/삭제 API
-<div class="highlight"><pre class="codehilite"><code>GET /addFavority -&gt; 즐겨찾기 추가합니다.</div>
-<div class="highlight"><pre class="codehilite"><code>GET /deleteFavority -&gt; 즐겨찾기 삭제합니다.</div>
+<div class="highlight"><pre class="codehilite"><code>POST /addFavority -&gt; 즐겨찾기 추가합니다.</div>
+<div class="highlight"><pre class="codehilite"><code>POST /deleteFavority -&gt; 즐겨찾기 삭제합니다.</div>
 
 * Request Header 구조
-<div class="highlight"><pre class="codehilite"><code>GET /products
+<div class="highlight"><pre class="codehilite"><code>
 Content-Type: application/json
 token: "User token"
 </code></pre></div>
 
 * Request Body(formdata) 구조
-<div class="highlight"><pre class="codehilite"><code>GET /products
+<div class="highlight"><pre class="codehilite"><code>
 office_id: "value"
 </code></pre></div>
 
@@ -141,4 +141,18 @@ office_id: "value"
     "errorMessage": "즐겨찾기 추가/삭제 실패: java.lang.NullPointerException",
     "model": null
 }
+</code></pre></div>
+
+# Social 계정 회원가입 API
+<div class="highlight"><pre class="codehilite"><code>POST /join -&gt; 회원가입을 요청합니다.</div>
+
+* Request Header 구조
+<div class="highlight"><pre class="codehilite"><code>
+Content-Type: application/json
+</code></pre></div>
+
+* Request Body(formdata) 구조
+<div class="highlight"><pre class="codehilite"><code>
+platform: (FB,KAKAO,NAVER,GOOGLE) 중 하나 
+token: "access token"
 </code></pre></div>
